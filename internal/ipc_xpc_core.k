@@ -1,4 +1,4 @@
-namespace core;
+namespace ipc_xpc_core;
 
 import std;
 

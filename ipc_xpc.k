@@ -1,7 +1,7 @@
 namespace ipc_xpc;
 
 import std;
-import .internal.core;
+import .internal.ipc_xpc_core;
 
 struct XpcConn {
     invalidated: bool = false,
@@ -26,7 +26,7 @@ fn send_request(c: XpcConn&, dict_keys: i64) -> XpcReply {
         c.invalidated = true;
         return XpcReply { ok: false, rc: 1, reply_seq: 0 };
     }
-    if !core::keys_within(dict_keys) {
+    if !ipc_xpc_core::keys_within(dict_keys) {
         return XpcReply { ok: false, rc: 2, reply_seq: 0 };
     }
     c.seq += 1;
