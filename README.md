@@ -1,6 +1,6 @@
 # k-ipc-xpc
 
-K1108 · 苹果进程通信 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1108 · 苹果进程通信 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 苹果 XPC 进程通信请求发送器，校验连接未失效、消息键数上限与对端响应序号递增。
 
@@ -11,7 +11,7 @@ K1108 · 苹果进程通信 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import ipc_xpc;`：
 
 ```sh
-k add kense-labs/k-ipc-xpc --version "^0.1.0"
+k add kense-labs/k-ipc-xpc --version "^0.1.1"
 k lock
 k audit
 ```
