@@ -15,13 +15,13 @@ struct XpcReply {
     reply_seq: i64  = 0,
 }
 
-fn xpc_diagnostic(rc: i64) -> const u8[:] {
+inline fn xpc_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "XPC connection invalidated or peer terminated"; }
     return "XPC dictionary key count out of bounds";
 }
 
-fn send_request(c: XpcConn&, dict_keys: i64) -> XpcReply {
+inline fn send_request(c: XpcConn&, dict_keys: i64) -> XpcReply {
     if c.invalidated || !c.peer_alive {
         c.invalidated = true;
         return XpcReply { ok: false, rc: 1, reply_seq: 0 };
